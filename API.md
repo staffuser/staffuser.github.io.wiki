@@ -1,6 +1,6 @@
 
 ![image](https://github.com/staffuser/staffuser.github.io/assets/119116574/37c0a8e8-d4f0-44d2-a505-e843aad161ad)
-
+<br>
 I decided to try connecting the API for gamepad and other devices to the project, although I don’t know if data is read from them.
 If there are people who can try this function, I will be glad.
 ```css
